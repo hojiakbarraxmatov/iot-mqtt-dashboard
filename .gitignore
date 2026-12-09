@@ -1,0 +1,10 @@
+.venv/
+venv/
+wheels/
+__pycache__/
+*.pyc
+knowledge.json
+rag_context.md
+samples.json
+.aider*
+.pytest_cache/
